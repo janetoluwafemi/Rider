@@ -1,0 +1,13 @@
+package org.example.rider.services;
+
+import org.example.rider.dtos.request.*;
+import org.example.rider.dtos.responses.*;
+
+public interface RiderServiceInterface {
+    RegisterRiderResponse registerRiderResponse(RegisterRiderRequest registerRiderRequest);
+    LogInRiderResponse logInRiderResponse(LogInRiderRequest logInRiderRequest);
+    AcceptOrderFromCustomerResponse acceptOrderFromCustomerResponse(AcceptOrderFromCustomerRequest acceptOrderFromCustomerRequest);
+    RejectOrderFromCustomerResponse rejectOrderFromCustomerResponse(RejectOrderFromCustomerRequest rejectOrderFromCustomerRequest);
+    TakeCustomerTotheirLocationResponse takeCustomerTotheirLocationResponse(TakeCustomerToTheirLocationRequest takeCustomerTotheirLocationRequest);
+    CheckIfPaymentHasBeenMadeByCustomerResponse checkIfPaymentHasBeenMadeByCustomerResponse(CheckIfPaymentHasBeenMadeByCustomerRequest checkIfPaymentHasBeenMadeByCustomerRequest);
+}
